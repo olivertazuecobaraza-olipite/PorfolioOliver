@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio personal - Desarrollador Web">
+    <title>Portfolio Personal</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header con navegación fija -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">Oliver</span>
+                <span class="logo-bracket">/&gt;</span>
+            </div>
+            
+            <ul class="nav__menu" id="navMenu">
+                <li class="nav__item">
+                    <a href="#inicio" class="nav__link">Inicio</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#sobre-mi" class="nav__link">Sobre mí</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#proyectos" class="nav__link">Proyectos</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#habilidades" class="nav__link">Habilidades</a>
+                </li>
+            </ul>
+
+            
+
+            <!-- Menú hamburguesa para móvil -->
+            <div class="nav__toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Sección Hero / Inicio -->
+    <section class="hero" id="inicio">
+        <div class="hero__container container">
+            <div class="hero__content">
+                <div class="hero__label">Desarrollador Full Stack</div>
+                <h1 class="hero__title">
+                    Hola, soy
+                    <span class="hero__name">Oliver</span>
+                </h1>
+                <p class="hero__tagline">
+                    Transformo ideas en experiencias digitales excepcionales con código limpio y diseño pensado.
+                </p>
+                <div class="hero__buttons">
+                    <a href="#proyectos" class="btn btn--primary">Ver Proyectos</a>
+                    <a href="" class="btn btn--secondary">Hablemos</a>
+                </div>
+            </div>
+            <div class="hero__decoration">
+                <div class="decoration-box box-1"></div>
+                <div class="decoration-box box-2"></div>
+                <div class="decoration-box box-3"></div>
+            </div>
+        </div>
+        <div class="hero__scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Sección Sobre Mí -->
+    <section class="about" id="sobre-mi">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">Sobre Mí</h2>
+            </div>
+            
+            <div class="about__content">
+                <div class="about__image-wrapper">
+                    <div class="about__image">
+                        <img src="./img/oliver.jpg" alt="Foto de perfil">
+                    </div>
+                    <div class="about__decoration"></div>
+                </div>
+                
+                <div class="about__text">
+                    <p class="about__description">
+                        Soy desarrollador Full Stack, apasionado por crear soluciones que combinan funcionalidad y diseño elegante. Me enfoco en código limpio, buenas prácticas y experiencias que realmente impacten al usuario.
+                    </p>
+                    
+                    
+                    <div class="about__info">
+                        <div class="info-item">
+                            <span class="info-label">Ubicación</span>
+                            <span class="info-value">Tarazona, Zaragoza</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email</span>
+                            <span class="info-value">Tazuecooliver@gmail.com<a href="#" class="__cf_email__" data-cfemail="c3b7b683a6aea2aaafeda0acae"></a></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Proyectos -->
+    <section class="projects" id="proyectos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Proyectos Destacados</h2>
+            </div>
+
+            <div class="projects__grid">
+                <!-- Proyecto 1 -->
+                <article class="project-card">
+                    <div class="project-card__image">
+                        <img src="./img/proyectos/InstaChat/InstaChatImg.png" alt="Proyecto 1">
+                        <div class="project-card__overlay">
+                            <a href="https://github.com/olivertazuecobaraza-olipite/InstaChat.git" class="project-link" target="_blank" rel="noopener">
+                                <span>Ver</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-card__content">
+                        <h3 class="project-card__title">Insta Chat</h3>
+                        <p class="project-card__description">
+                            Una app de mensajeria instantnia, IOS, Android, Windows y Mac
+                        </p>
+                        <div class="project-card__tags">
+                            <span class="tag">C#</span>
+                            <span class="tag">Maui .NET9</span>
+                            <span class="tag">FireBase</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Proyecto 2 -->
+                <article class="project-card">
+                    <div class="project-card__image">
+                        <img src="./img/proyectos/Cara/CarImg.png" alt="Proyecto 2">
+                        <div class="project-card__overlay">
+                            <a href="https://github.com/olivertazuecobaraza-olipite/CARA.git" class="project-link" target="_blank" rel="noopener">
+                                <span>Ver</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-card__content">
+                        <h3 class="project-card__title">Cara</h3>
+                        <p class="project-card__description">
+                            App para android que simula un Concesionario su catalogo y garage
+                        </p>
+                        <div class="project-card__tags">
+                            <span class="tag">Kotlin</span>
+                            <span class="tag">Compose</span>
+                            <span class="tag">FireBase</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Proyecto 3 -->
+                <article class="project-card">
+                    <div class="project-card__image">
+                        <img src="./img/proyectos/tetris/TetrisImg.png" alt="Proyecto 3">
+                        <div class="project-card__overlay">
+                            <a href="https://github.com/olivertazuecobaraza-olipite/TETRIS.git" class="project-link" target="_blank" rel="noopener">
+                                <span>Ver</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-card__content">
+                        <h3 class="project-card__title">Tetris</h3>
+                        <p class="project-card__description">
+                            Juego del Tetris hecho en Java puro
+                        </p>
+                        <div class="project-card__tags">
+                            <span class="tag">Java</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Proyecto 4 -->
+                <article class="project-card">
+                    <div class="project-card__image">
+                        <img src="./img/proyectos/buscaminas/BuscaminasImg.png" alt="Proyecto 4">
+                        <div class="project-card__overlay">
+                            <a href="https://github.com/olivertazuecobaraza-olipite/BUSCAMINAS.git" class="project-link" target="_blank" rel="noopener">
+                                <span>Ver</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-card__content">
+                        <h3 class="project-card__title">Busca minas</h3>
+                        <p class="project-card__description">
+                            Juego del Busca Minas hecho en Java puro
+                        </p>
+                        <div class="project-card__tags">
+                            <span class="tag">Java</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Proyecto 5 -->
+                <article class="project-card">
+                    <div class="project-card__image">
+                        <img src="./img/proyectos/snake/SnakeImg.png" alt="Proyecto 4">
+                        <div class="project-card__overlay">
+                            <a href="https://github.com/olivertazuecobaraza-olipite/Snake.git" class="project-link" target="_blank" rel="noopener">
+                                <span>Ver</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-card__content">
+                        <h3 class="project-card__title">Snake</h3>
+                        <p class="project-card__description">
+                            Juego del Snake hecho en Java puro
+                        </p>
+                        <div class="project-card__tags">
+                            <span class="tag">Java</span>
+                        </div>
+                    </div>
+                </article>
+                
+                 <!-- Proyecto 6 -->
+                <article class="project-card">
+                    <div class="project-card__image">
+                        <img src="./img/proyectos/Galaxy/GalaxyImg.png" alt="Proyecto 4">
+                        <div class="project-card__overlay">
+                            <a href="#" class="project-link" target="_blank" rel="noopener">
+                                <span>En Proceso</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-card__content">
+                        <h3 class="project-card__title">Galaxy App</h3>
+                        <p class="project-card__description">
+                            App de gestion de proyectos y eventos, Android, IOS, Windows y Mac
+                        </p>
+                        <div class="project-card__tags">
+                            <span class="tag">C#</span>
+                            <span class="tag">Maui .NET10</span>
+                            <span class="tag">FireBase</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Habilidades -->
+    <section class="skills" id="habilidades">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Habilidades Técnicas</h2>
+            </div>
+
+            <div class="skills__grid">
+                <!-- Frontend -->
+                <div class="skills__category">
+                    <h3 class="skills__category-title">Frontend</h3>
+                    <div class="skills__icons">
+                        <div class="skill-icon" data-tooltip="Compose">
+                            <img src="img/logos/Cmopose.png" alt="Compose">
+                            <span>Kotlin Compose</span>
+                        </div>
+                        <div class="skill-icon" data-tooltip=".Net">
+                            <img src="img/logos/MauiNetLogo.png" alt=".Net">
+                            <span>Maui .Net</span>
+                        </div>    
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="skills__category">
+                    <h3 class="skills__category-title">Backend</h3>
+                    <div class="skills__icons">
+                        <div class="skill-icon" data-tooltip="MySql">
+                            <img src="img/logos/MySqlLogo.png" alt="MySql">
+                            <span>MySql</span>
+                        </div>   
+                        <div class="skill-icon" data-tooltip="Spring">
+                            <img src="img/logos/SpringLogo.png" alt="Spring">
+                            <span>Spring Boot/Security</span>
+                        </div>   
+                        <div class="skill-icon" data-tooltip="FireBase">
+                            <img src="img/logos/FireBaseLogo.png" alt="FireBase">
+                            <span>FireBase</span>
+                        </div> 
+
+                    </div>
+                </div>
+                <!-- Otras -->
+                <div class="skills__category">
+                    <h3 class="skills__category-title">Mas</h3>
+                    <div class="skills__icons">
+                        <div class="skill-icon" data-tooltip="Git">
+                            <img src="img/logos/Git.svg" alt="Git">
+                            <span>Git</span>
+                        </div>   
+                        <div class="skill-icon" data-tooltip="Java">
+                            <img src="img/logos/JavaLogo.webp" alt="Java">
+                            <span>Java</span>
+                        </div>   
+                        <div class="skill-icon" data-tooltip="C#">
+                            <img src="img/logos/Cs.png" alt="C#">
+                            <span>C#</span>
+                        </div> 
+                         <div class="skill-icon" data-tooltip="Kotlin">
+                            <img src="img/logos/KotlinLogo.png" alt="Kotlin">
+                            <span>Kotlin</span>
+                        </div> 
+                         <div class="skill-icon" data-tooltip="Linux">
+                            <img src="img/logos/LinuxLogo.png" alt="Linux">
+                            <span>Linux</span>
+                        </div> 
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__text">
+                    <p>2026 Oliver.</p>
+                    <p class="footer__made">Hecho con <span class="heart">♥</span> y mucho café</p>
+                </div>
+                <div class="footer__links">
+                    <a href="https://github.com/olivertazuecobaraza-olipite" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Scroll to Top -->
+    <button class="scroll-top" id="scrollTop" aria-label="Volver arriba">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points
